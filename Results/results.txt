@@ -1,0 +1,241 @@
+[1] "D:/Inference Project"
+[1] 306  12
+ [1] "id"       "age"      "sex"      "cp"       "trestbps" "chol"     "fbs"      "restecg"  "thalach" 
+[10] "exang"    "oldpeak"  "slope"   
+'data.frame':	306 obs. of  12 variables:
+ $ id      : int  1 2 3 4 5 6 7 8 2 9 ...
+ $ age     : int  63 67 67 37 41 56 62 57 67 63 ...
+ $ sex     : int  1 1 1 1 0 1 0 0 1 1 ...
+ $ cp      : int  1 4 4 3 2 2 4 4 4 4 ...
+ $ trestbps: int  145 160 120 130 130 120 140 120 160 130 ...
+ $ chol    : int  233 286 229 250 204 236 268 354 286 254 ...
+ $ fbs     : int  1 0 0 0 0 0 0 0 0 0 ...
+ $ restecg : int  2 2 2 0 2 0 2 0 2 2 ...
+ $ thalach : int  150 108 129 187 172 178 160 163 108 147 ...
+ $ exang   : int  0 1 1 0 0 0 0 1 1 0 ...
+ $ oldpeak : num  2.3 1.5 2.6 3.5 1.4 0.8 3.6 0.6 1.5 1.4 ...
+ $ slope   : int  3 2 2 3 1 1 3 1 2 2 ...
+       id              age             sex              cp           trestbps        chol      
+ Min.   :  1.00   Min.   :29.00   Min.   :0.000   Min.   :1.000   Min.   : 94   Min.   :126.0  
+ 1st Qu.: 74.25   1st Qu.:48.00   1st Qu.:0.000   1st Qu.:3.000   1st Qu.:120   1st Qu.:211.2  
+ Median :150.50   Median :56.00   Median :1.000   Median :3.000   Median :130   Median :242.5  
+ Mean   :150.53   Mean   :54.56   Mean   :0.683   Mean   :3.167   Mean   :132   Mean   :247.1  
+ 3rd Qu.:226.75   3rd Qu.:61.00   3rd Qu.:1.000   3rd Qu.:4.000   3rd Qu.:140   3rd Qu.:276.8  
+ Max.   :303.00   Max.   :77.00   Max.   :1.000   Max.   :4.000   Max.   :200   Max.   :564.0  
+                                                                                               
+      fbs            restecg     thalach          exang           oldpeak          slope      
+ Min.   :0.0000   Min.   :0   Min.   : 71.0   Min.   :0.0000   Min.   :0.000   Min.   :1.000  
+ 1st Qu.:0.0000   1st Qu.:0   1st Qu.:132.2   1st Qu.:0.0000   1st Qu.:0.000   1st Qu.:1.000  
+ Median :0.0000   Median :1   Median :152.0   Median :0.0000   Median :0.800   Median :2.000  
+ Mean   :0.1471   Mean   :1   Mean   :149.2   Mean   :0.3333   Mean   :1.044   Mean   :1.607  
+ 3rd Qu.:0.0000   3rd Qu.:2   3rd Qu.:165.8   3rd Qu.:1.0000   3rd Qu.:1.600   3rd Qu.:2.000  
+ Max.   :1.0000   Max.   :2   Max.   :202.0   Max.   :1.0000   Max.   :6.200   Max.   :3.000  
+                                                                               NAs    :1      
+[1] 3
+[1] 303  12
+      id      age      sex       cp trestbps     chol      fbs  restecg  thalach    exang  oldpeak 
+       0        0        0        0        0        0        0        0        0        0        0 
+   slope 
+       1 
+[1] 0
+[1] 302  12
+       id              age             sex               cp           trestbps          chol      
+ Min.   :  1.00   Min.   :29.00   Min.   :0.0000   Min.   :1.000   Min.   : 94.0   Min.   :126.0  
+ 1st Qu.: 77.25   1st Qu.:48.00   1st Qu.:0.0000   1st Qu.:3.000   1st Qu.:120.0   1st Qu.:211.2  
+ Median :152.50   Median :56.00   Median :1.0000   Median :3.000   Median :130.0   Median :241.5  
+ Mean   :152.45   Mean   :54.45   Mean   :0.6788   Mean   :3.159   Mean   :131.6   Mean   :246.9  
+ 3rd Qu.:227.75   3rd Qu.:61.00   3rd Qu.:1.0000   3rd Qu.:4.000   3rd Qu.:140.0   3rd Qu.:275.0  
+ Max.   :303.00   Max.   :77.00   Max.   :1.0000   Max.   :4.000   Max.   :200.0   Max.   :564.0  
+      fbs            restecg          thalach          exang           oldpeak          slope      
+ Min.   :0.0000   Min.   :0.0000   Min.   : 71.0   Min.   :0.0000   Min.   :0.000   Min.   :1.000  
+ 1st Qu.:0.0000   1st Qu.:0.0000   1st Qu.:133.2   1st Qu.:0.0000   1st Qu.:0.000   1st Qu.:1.000  
+ Median :0.0000   Median :1.0000   Median :152.5   Median :0.0000   Median :0.800   Median :2.000  
+ Mean   :0.1457   Mean   :0.9934   Mean   :149.6   Mean   :0.3278   Mean   :1.041   Mean   :1.603  
+ 3rd Qu.:0.0000   3rd Qu.:2.0000   3rd Qu.:166.0   3rd Qu.:1.0000   3rd Qu.:1.600   3rd Qu.:2.000  
+ Max.   :1.0000   Max.   :2.0000   Max.   :202.0   Max.   :1.0000   Max.   :6.200   Max.   :3.000  
+
+  0   1 
+ 97 205 
+
+  1   2   3   4 
+ 23  50  85 144 
+
+  0   1 
+258  44 
+
+  0   1   2 
+150   4 148 
+
+  0   1 
+203  99 
+
+  1   2   3 
+141 140  21 
+ [1] "age"      "sex"      "cp"       "trestbps" "chol"     "fbs"      "restecg"  "thalach"  "exang"   
+[10] "oldpeak"  "slope"   
+[1] 302  11
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+ [1] "age"      "sex"      "cp"       "trestbps" "chol"     "fbs"      "restecg"  "thalach"  "exang"   
+[10] "oldpeak"  "slope"    "hr.pct"   "rpp"     
+[1] 302  13
+null device 
+          1 
+        age       sex         cp   trestbps       chol        fbs  restecg     thalach      exang
+1 0.9448124 0.6867343 -2.2449776  0.7693257 -0.2674468  2.4174822 1.011699  0.01894065 -0.6971871
+2 1.3866759 0.6867343  0.8745772  1.6277112  0.7559225 -0.4122838 1.011699 -1.81497663  1.4295857
+3 1.3866759 0.6867343  0.8745772 -0.6613169 -0.3446823 -0.4122838 1.011699 -0.89801799  1.4295857
+    oldpeak     slope     hr.pct        rpp
+1 1.0825957 2.2674184  0.4072844  0.5378660
+2 0.3944738 0.6447635 -1.5386322 -0.6105531
+3 1.3406414 0.6447635 -0.4682807 -1.0730037
+     age      sex       cp trestbps     chol      fbs  restecg  thalach    exang  oldpeak    slope 
+       0        0        0        0        0        0        0        0        0        0        0 
+  hr.pct      rpp 
+       0        0 
+null device 
+          1 
+  Clusters Silhouette
+1        2     0.1881
+2        3     0.1620
+3        4     0.1526
+4        5     0.1216
+5        6     0.1168
+6        7     0.1208
+7        8     0.1255
+8        9     0.1258
+9       10     0.1254
+[1] 178 124
+[1] 3153.232
+[1] 759.7682
+[1] 19.42
+[1] 0.1881
+  Cluster   age  sex   cp trestbps   chol  fbs restecg thalach exang oldpeak slope hr.pct   rpp
+1       1 52.48 0.65 2.83   130.22 247.81 0.12    0.83  163.88  0.11    0.54  1.32   0.98 21.33
+2       2 57.27 0.73 3.63   133.47 245.48 0.18    1.23  129.02  0.65    1.76  2.01   0.79 17.25
+null device 
+          1 
+[1] 122 180
+       1     2
+1  0.495 0.505
+2  0.998 0.002
+3  0.999 0.001
+4  0.167 0.833
+5  0.005 0.995
+6  0.000 1.000
+7  0.660 0.340
+8  0.167 0.833
+10 0.801 0.199
+11 0.912 0.088
+[1] 20
+[1] 0.188
+      CMeans
+KMeans   1   2
+     1   0 178
+     2 122   2
+  Cluster   age  sex   cp trestbps   chol  fbs restecg thalach exang oldpeak slope hr.pct   rpp
+1       1 57.20 0.73 3.65   133.04 245.55 0.17    1.23  128.73  0.65    1.77  2.00   0.79 17.15
+2       2 52.58 0.64 2.83   130.55 247.73 0.13    0.83  163.69  0.11    0.55  1.33   0.98 21.36
+null device 
+          1 
+fitting ...
+  |                                                                                                     |                                                                                             |   0%  |                                                                                                     |======                                                                                       |   7%  |                                                                                                     |============                                                                                 |  13%  |                                                                                                     |===================                                                                          |  20%  |                                                                                                     |=========================                                                                    |  27%  |                                                                                                     |===============================                                                              |  33%  |                                                                                                     |=====================================                                                        |  40%  |                                                                                                     |===========================================                                                  |  47%  |                                                                                                     |==================================================                                           |  53%  |                                                                                                     |========================================================                                     |  60%  |                                                                                                     |==============================================================                               |  67%  |                                                                                                     |====================================================================                         |  73%  |                                                                                                     |==========================================================================                   |  80%  |                                                                                                     |=================================================================================            |  87%  |                                                                                                     |=======================================================================================      |  93%  |                                                                                                     |=============================================================================================| 100%
+---------------------------------------------------- 
+Gaussian finite mixture model fitted by EM algorithm 
+---------------------------------------------------- 
+
+Mclust VEV (ellipsoidal, equal shape) model with 2 components: 
+
+ log-likelihood   n  df       BIC       ICL
+       -2855.92 302 197 -6836.794 -6836.794
+
+Clustering table:
+  1   2 
+128 174 
+[1] "VEV"
+Bayesian Information Criterion (BIC): 
+        EII       VII       EEI      VEI EVI VVI EEE VEE EVE VVE       EEV       VEV EVV VVV
+2 -10807.08 -10800.32 -10713.36 -10716.5  NA  NA  NA  NA  NA  NA -7388.303 -6836.794  NA  NA
+
+Top 3 models based on the BIC criterion: 
+     VEV,2      EEV,2      EEI,2 
+ -6836.794  -7388.303 -10713.361 
+   [,1] [,2]
+1     1    0
+2     1    0
+3     1    0
+4     0    1
+5     0    1
+6     0    1
+7     0    1
+8     1    0
+10    0    1
+11    1    0
+[1] 0.1258
+      GMM
+KMeans   1   2
+     1 139  39
+     2  35  89
+  Cluster   age  sex   cp trestbps   chol  fbs restecg thalach exang oldpeak slope hr.pct   rpp
+1       1 53.16 0.61 2.93   130.08 243.10 0.00    0.92  156.24  0.00    0.80  1.48   0.94 20.32
+2       2 56.20 0.77 3.47   133.56 251.95 0.34    1.09  140.50  0.77    1.37  1.77   0.86 18.75
+null device 
+          1 
+null device 
+          1 
+eps = 1.8 | Clusters = 6 | Noise = 234 
+eps = 2 | Clusters = 8 | Noise = 188 
+eps = 2.2 | Clusters = 5 | Noise = 144 
+eps = 2.4 | Clusters = 3 | Noise = 102 
+eps = 2.6 | Clusters = 2 | Noise = 66 
+eps = 2.8 | Clusters = 4 | Noise = 42 
+eps = 3 | Clusters = 3 | Noise = 32 
+eps = 3.2 | Clusters = 1 | Noise = 19 
+eps = 3.5 | Clusters = 1 | Noise = 8 
+
+--- eps = 2.6 ---
+
+  0   1   2 
+ 66 229   7 
+
+--- eps = 2.8 ---
+
+  0   1   2   3   4 
+ 42 238   8  10   4 
+
+--- eps = 3 ---
+
+  0   1   2   3 
+ 32 257   9   4 
+DBSCAN clustering for 302 objects.
+Parameters: eps = 3.2, minPts = 5
+Using euclidean distances and borderpoints = TRUE
+The clustering contains 1 cluster(s) and 19 noise points.
+
+  0   1 
+ 19 283 
+
+Available fields: cluster, eps, minPts, metric, borderPoints
+
+  0   1 
+ 19 283 
+[1] 19
+[1] 0.2186
+      DBSCAN
+KMeans   0   1
+     1   7 171
+     2  12 112
+  Cluster   age  sex   cp trestbps   chol  fbs restecg thalach exang oldpeak slope hr.pct   rpp
+1       0 57.89 0.47 2.89   154.95 272.21 0.58    1.32  145.79  0.37    2.08  2.16    0.9 22.56
+2       1 54.22 0.69 3.18   129.99 245.15 0.12    0.97  149.82  0.33    0.97  1.57    0.9 19.46
+null device 
+          1 
+                  Model Clusters NoisePoints Silhouette
+1               K-Means        2           0     0.1881
+2 Fuzzy C-Means (m=1.2)        2           0     0.1880
+3             GMM (VEV)        2           0     0.1258
+4      DBSCAN (eps=3.2)        1          19     0.2186
